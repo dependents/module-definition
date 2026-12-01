@@ -40,10 +40,13 @@
     "node-source-walk": "^8.0.0"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^4.1.10",
-    "memfs": "^4.66.1",
+    "@vitest/coverage-v8": "^4.1.12",
+    "memfs": "^4.80.1",
     "unionfs": "^4.6.0",
-    "vitest": "^4.1.10",
+    "vitest": "^4.1.12",
     "xo": "^2.0.2"
+  },
+  "allowScripts": {
+    "unrs-resolver@1.11.1": true
   }
 }
